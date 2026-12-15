@@ -4,9 +4,8 @@
 [![Node.js >= 18](https://img.shields.io/badge/Node.js-%3E%3D18-339933.svg)](https://nodejs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6.svg)](https://www.typescriptlang.org/)
 [![MCP](https://img.shields.io/badge/MCP-stdio-black.svg)](https://modelcontextprotocol.io/)
-<!-- Glama badge placeholder (uncomment once listed on Glama):
+
 [![citedpulse-mcp MCP server](https://glama.ai/mcp/servers/northbeam-dev/citedpulse-mcp/badge)](https://glama.ai/mcp/servers/northbeam-dev/citedpulse-mcp)
--->
 
 A lightweight, **free, zero-API-key, read-only** [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server for **Generative Engine Optimization (GEO)** and technical SEO diagnostics.
 
