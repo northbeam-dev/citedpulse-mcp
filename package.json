@@ -1,0 +1,57 @@
+{
+  "name": "citedpulse-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.citedpulse/citedpulse-mcp",
+  "description": "Free, zero-API-key MCP server for GEO readiness diagnostics: AI crawler robots.txt checks, no-JS HTML & JSON-LD inspection, llms.txt validation, and 1/2/3-gram keyword density audits.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "citedpulse-mcp": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "geo",
+    "generative-engine-optimization",
+    "seo",
+    "ai-search",
+    "llms-txt",
+    "robots-txt",
+    "ngram",
+    "citedpulse"
+  ],
+  "homepage": "https://citedpulse.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/northbeam-dev/citedpulse-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/northbeam-dev/citedpulse-mcp/issues"
+  },
+  "author": "CitedPulse (https://citedpulse.com)",
+  "license": "MIT",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts/chmod.mjs",
+    "prepare": "node scripts/prepare.mjs",
+    "test": "npm run build && tsc -p tsconfig.test.json && node --test build-tests/tests/*.test.js",
+    "test:e2e": "npm run build && node scripts/e2e-stdio.mjs",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.9.3"
+  }
+}
